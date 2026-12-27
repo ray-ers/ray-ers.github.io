@@ -2,7 +2,7 @@
 # General Site Settings
 title: Kien Pham
 logo: # You can add own logo. For example '/images/logo.png'.
-description: Personal website of Kien Pham, an environmental researcher working on urban ecosystems, nature-based solutions, ecosystem services, and resilient cities.
+description: Website of Pham Trung Kien (Kien Pham). Urban ecosystem services, nature-based solutions and international cooperation.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://kien-pham.com" # the base hostname & protocol for your site, e.g. http://example.com
 
@@ -10,7 +10,7 @@ url: "https://kien-pham.com" # the base hostname & protocol for your site, e.g. 
 # Author Settings
 author:
   name: Kien Pham (Ray)
-  bio: I hold a PhD in Earth and Environmental Sciences from Gustave Eiffel University. My work examines how nature-based solutions can support more resilient and sustainable cities. Alongside research, I am interested in teaching, science communication, and making complex environmental ideas more accessible.
+    bio: I hold a PhD in environmental research and work on international cooperation at Nha Trang University.
   avatar: '/images/Author.jpeg'
   
 social:
@@ -21,14 +21,14 @@ social:
 
 #-------------------------------
 # Footer Settings
-footer_text: "A space for research, teaching, writing, and reflections on the relationships between humans, cities, and nature."
+footer_text: "Research and profile of Pham Trung Kien. Views are my own."
 tags_widget_title: "Explore Tags"
 
 #-------------------------------
 # Hero Settings
 hero:
   hero__title: Hey, I’m Kien :) 
-  hero__description: I research urban ecosystems and share my work, writing, teaching resources, and visual stories here.
+  hero__description: I study what nature gives to cities, and work on international cooperation at Nha Trang University.
   hero__image: '/images/01-1.jpg'
 
 
