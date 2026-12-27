@@ -49,11 +49,6 @@ contact:
 
 
 #-------------------------------
-# Google Analytics
-google-analytics: G-SEF15G74N4 # Add your identifier. For example UA-99631805-1.
-
-
-#-------------------------------
 # Build Settings
 markdown: kramdown
 permalink: /:title 
