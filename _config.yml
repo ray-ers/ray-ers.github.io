@@ -10,7 +10,7 @@ url: "https://kien-pham.com" # the base hostname & protocol for your site, e.g. 
 # Author Settings
 author:
   name: Kien Pham (Ray)
-    bio: I hold a PhD in environmental research and work on international cooperation at Nha Trang University.
+  bio: I hold a PhD in environmental research and work on international cooperation at Nha Trang University.
   avatar: '/images/Author.jpeg'
   
 social:
