@@ -1,53 +1,27 @@
 ---
 layout: default
 ---
-
-{%- comment -%}
-  Posts keep their language category (category: en / vi) and are grouped
-  on the homepage by a separate topic field (topic: research / ideas / life).
-  site.posts is used instead of paginator.posts so every English post is
-  available to its column regardless of pagination.
-{%- endcomment -%}
-
-{%- assign english_posts = site.posts | where: "category", "en" -%}
-{%- assign research_posts = english_posts | where: "topic", "research" -%}
-{%- assign ideas_posts    = english_posts | where: "topic", "ideas" -%}
-{%- assign life_posts     = english_posts | where: "topic", "life" -%}
-
-<!-- Hero Section -->
 {% include hero.html %}
 
-<!-- Topic Columns -->
-<section class="topic-section">
-  <div class="container">
-
-    <div class="topic-columns animate">
-
-      {% include topic-column.html
-        title="Research"
-        description="Notes on urban resilience, nature-based solutions, and environmental assessment."
-        topic="research"
-        url="/research/"
-        posts=research_posts
-      %}
-
-      {% include topic-column.html
-        title="Essays & Ideas"
-        description="Essays, guides, and exploratory writing on scholarship, education, and communication."
-        topic="ideas"
-        url="/ideas/"
-        posts=ideas_posts
-      %}
-
-      {% include topic-column.html
-        title="Life"
-        description="Personal observations, travel, photography, and everyday experiences."
-        topic="life"
-        url="/life/"
-        posts=life_posts
-      %}
-
+<section class="container">
+  <div class="row">
+    <div class="col col-8 push-2 col-d-12 push-d-0">
+      <div class="cv-section">
+        <h2 class="cv-section__title">Selected publications</h2>
+          <div class="cv-item">
+            <h3 class="cv-item__title"><a href="https://doi.org/10.53941/eesus.2026.100015">Untangling the Food-Water-Soil Nexus through the Lens of Ecosystem Services and Disservices in Urban Gardens</a></h3>
+            <p class="cv-item__meta">Earth: Environmental Sustainability, 2026</p>
+          </div>
+          <div class="cv-item">
+            <h3 class="cv-item__title"><a href="https://doi.org/10.1007/s11625-025-01693-9">The perspective of youth: envisioning transformative pathways and desirable futures for people and nature</a></h3>
+            <p class="cv-item__meta">Sustainability Science, 2026</p>
+          </div>
+          <div class="cv-item">
+            <h3 class="cv-item__title"><a href="https://doi.org/10.1016/j.landusepol.2023.106599">Effects of urbanisation on ecosystem service values: A case study of Nha Trang, Vietnam</a></h3>
+            <p class="cv-item__meta">Land Use Policy, 2023</p>
+          </div>
+        <p><a href="{{ '/cv/' | relative_url }}">Full CV</a></p>
+      </div>
     </div>
-
   </div>
 </section>
