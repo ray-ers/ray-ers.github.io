@@ -449,7 +449,31 @@ sitemap: false
       crown: { mode: "blade", shape: "banana", along: true, count: [7, 9], blade: [52, 70], midrib: 4.5, floor: true } },
     { id: "fanpalm", en: "Fan palm", latin: "Trachycarpus",
       leaf: "fanpalm", size: [90, 165], droop: [0.1, 0.5], depth: 0, weep: 0,
-      crown: { mode: "blade", shape: "fanpalm", along: true, count: [7, 9], blade: [52, 72], midrib: 2.6, floor: true } }
+      crown: { mode: "blade", shape: "fanpalm", along: true, count: [7, 9], blade: [52, 72], midrib: 2.6, floor: true } },
+    { id: "plum", en: "Plum blossom", latin: "Prunus mume",
+      leaf: "plum", size: [11, 15], aspect: [1, 1], stem: [1, 2], arr: "alternate", spacing: 24, droop: [0, 0.3], spread: 0.9, child: [0.62, 0.86], depth: 5, weep: -0.03 },
+    { id: "hibiscus", en: "Hibiscus", latin: "Hibiscus rosa-sinensis",
+      leaf: "ovate", size: [12, 17], aspect: [0.5, 0.6], stem: [5, 8], arr: "alternate", spacing: 20, droop: [0.15, 0.4], spread: 0.8, child: [0.6, 0.82], depth: 4, weep: 0.05, bloom: { kind: "hibiscus", size: [27, 35], chance: 0.6 } },
+    { id: "plumeria", en: "Frangipani", latin: "Plumeria",
+      leaf: "ovate", size: [20, 27], aspect: [0.3, 0.36], stem: [4, 7], arr: "tips", spacing: 26, droop: [0.1, 0.35], spread: 0.85, child: [0.6, 0.8], depth: 4, weep: -0.03, bloom: { kind: "plumeria", size: [17, 22], chance: 0.8 } },
+    { id: "peony", en: "Peony", latin: "Paeonia",
+      leaf: "fig", size: [13, 18], aspect: [1, 1], stem: [6, 10], arr: "alternate", spacing: 26, droop: [0.15, 0.4], spread: 0.8, child: [0.6, 0.8], depth: 4, weep: 0.08, bloom: { kind: "peony", size: [28, 37], chance: 0.55 } },
+    { id: "camellia", en: "Camellia", latin: "Camellia japonica",
+      leaf: "ovate", size: [11, 15], aspect: [0.46, 0.56], stem: [2, 4], arr: "alternate", spacing: 15, droop: [0.05, 0.3], spread: 0.75, child: [0.6, 0.8], depth: 5, weep: 0.02, bloom: { kind: "camellia", size: [21, 27], chance: 0.35 } },
+    { id: "mum", en: "Chrysanthemum", latin: "Chrysanthemum",
+      leaf: "lobed", size: [10, 14], aspect: [0.5, 0.6], stem: [2, 4], arr: "alternate", spacing: 19, droop: [0.1, 0.35], spread: 0.7, child: [0.62, 0.84], depth: 4, weep: 0.1, bloom: { kind: "mum", size: [25, 33], chance: 0.6 } },
+    { id: "jasmine", en: "Jasmine", latin: "Jasminum",
+      leaf: "ovate", size: [8, 11], aspect: [0.42, 0.5], stem: [2, 3], arr: "opposite", spacing: 19, droop: [0.15, 0.4], spread: 0.65, child: [0.72, 0.94], depth: 4, weep: 0.4, bloom: { kind: "jasmine", size: [18, 23], chance: 0.9 } },
+    { id: "lily", en: "Lily", latin: "Lilium",
+      leaf: "lance", size: [15, 21], aspect: [0.16, 0.2], stem: [1, 2], arr: "alternate", spacing: 15, droop: [0.1, 0.35], spread: 0.65, child: [0.64, 0.86], depth: 4, weep: 0.15, bloom: { kind: "lily", size: [29, 38], chance: 0.55 } },
+    { id: "dogwood", en: "Dogwood", latin: "Cornus",
+      leaf: "ovate", size: [10, 14], aspect: [0.5, 0.6], stem: [2, 4], arr: "opposite", spacing: 32, droop: [0.1, 0.35], spread: 0.85, child: [0.62, 0.82], depth: 5, weep: 0, bloom: { kind: "dogwood", size: [17, 23], chance: 0.6 } },
+    { id: "rose", en: "Rose", latin: "Rosa",
+      leaf: "ovate", size: [9, 12], aspect: [0.6, 0.7], stem: [2, 4], arr: "alternate", spacing: 15, droop: [0.1, 0.35], spread: 0.75, child: [0.66, 0.88], depth: 4, weep: 0.2, bloom: { kind: "rose", size: [20, 26], chance: 0.6 } },
+    { id: "cosmos", en: "Cosmos", latin: "Cosmos bipinnatus",
+      leaf: "needles", size: [10, 14], aspect: [1, 1], stem: [1, 2], arr: "alternate", spacing: 24, droop: [0, 0.25], spread: 0.65, child: [0.7, 0.92], depth: 4, weep: 0.06, bloom: { kind: "cosmos", size: [22, 29], chance: 0.75 } },
+    { id: "hydrangea", en: "Hydrangea", latin: "Hydrangea macrophylla",
+      leaf: "ovate", size: [14, 19], aspect: [0.55, 0.65], stem: [3, 5], arr: "opposite", spacing: 34, droop: [0.1, 0.35], spread: 0.75, child: [0.6, 0.8], depth: 4, weep: 0.05, bloom: { kind: "hydrangea", size: [36, 46], chance: 0.5 } }
   ];
   var PLANT = {};
   PLANTS.forEach(function (p, i) { PLANT[p.id] = p; p.index = i; });
@@ -457,8 +481,8 @@ sitemap: false
   /* ---- leaf silhouettes, in unit space (KomorebiLeafShape, and four more) ---- */
   var BASE = { palmate: 0.35, fan: 0.7, lance: 1.15, blade: 1.15, ovate: 1, lobed: 1, heartRound: 0.78, bilobed: 0.85,
                palmateCompound: 0.95, pinnate: 1.5, bipinnate: 1.55, wisteria: 1.5, ivy: 0.28, monstera: 0.4,
-               blossom: 0.2, magnolia: 0.2, needles: 1, sickle: 1.15, tulip: 0.7, deltoid: 0.62, star: 0.3, holly: 1, fig: 0.4, lotus: 0.05, banana: 0.45, fanpalm: 0.1 };
-  var EVEN = { palmateCompound: 1, pinnate: 1, bipinnate: 1, palmate: 1, fan: 1, wisteria: 1, monstera: 1, blossom: 1, magnolia: 1, needles: 1, tulip: 1, star: 1, fig: 1 };
+               blossom: 0.2, plum: 0.2, magnolia: 0.2, needles: 1, sickle: 1.15, tulip: 0.7, deltoid: 0.62, star: 0.3, holly: 1, fig: 0.4, lotus: 0.05, banana: 0.45, fanpalm: 0.1 };
+  var EVEN = { palmateCompound: 1, pinnate: 1, bipinnate: 1, palmate: 1, fan: 1, wisteria: 1, monstera: 1, blossom: 1, plum: 1, magnolia: 1, needles: 1, tulip: 1, star: 1, fig: 1 };
   function polar(c, n, f) {
     c.beginPath();
     for (var k = 0; k <= n; k++) { var p = f(k / n * TAU); if (k) c.lineTo(p[0], p[1]); else c.moveTo(p[0], p[1]); }
@@ -473,7 +497,59 @@ sitemap: false
     c.bezierCurveTo(X(l * 1.2, w * 1.1), Y(l * 1.2, w * 1.1), X(l * 0.2, w * 1.3), Y(l * 0.2, w * 1.3), x, y);
     c.fill();
   }
+  /* A petal from r0 to r1, w half wide. Tip: 0 round, 1 pointed, -1 notched. */
+  function petal(c, a, r0, r1, w, tip) {
+    var l = r1 - r0; c.save(); c.rotate(a); c.beginPath(); c.moveTo(r0, 0);
+    if (tip > 0) { c.bezierCurveTo(r0 + l * 0.25, -w * 1.2, r0 + l * 0.7, -w, r1, 0); c.bezierCurveTo(r0 + l * 0.7, w, r0 + l * 0.25, w * 1.2, r0, 0); }
+    else {
+      var e = tip < 0 ? w * 0.3 : 0;
+      c.bezierCurveTo(r0 + l * 0.25, -w * 0.9, r1, -w * 1.5, r1, -e); if (tip < 0) c.lineTo(r1 - l * 0.13, 0); c.lineTo(r1, e);
+      c.bezierCurveTo(r1, w * 1.5, r0 + l * 0.25, w * 0.9, r0, 0);
+    }
+    c.fill(); c.restore();
+  }
+  function ringOf(c, n, r0, r1, w, tip, turn) { for (var k = 0; k < n; k++) petal(c, k / n * TAU + (turn || 0), r0, r1, w, tip); }
+  /* Light let through between petals: drawn, then taken away. */
+  function light(c, f) { var op = c.globalCompositeOperation; c.globalCompositeOperation = "destination-out"; c.strokeStyle = c.fillStyle; c.lineCap = "round"; f(); c.globalCompositeOperation = op; }
+  function folds(c, n, r, turn, w) { c.lineWidth = w || 0.075; for (var k = 0; k < n; k++) { var a = k / n * TAU + turn; c.beginPath(); c.arc(0, 0, r, a, a + TAU / n * 0.74); c.stroke(); } }
+  function heart(c, r) { light(c, function () { c.beginPath(); c.arc(0, 0, r * 1.7, 0, TAU); c.fill(); }); c.beginPath(); c.arc(0, 0, r, 0, TAU); c.fill(); }
   var SHAPES = {
+    plum: function (c) { ringOf(c, 5, 0.1, 1, 0.5, 0, 0.3); heart(c, 0.14); },
+    hibiscus: function (c) {
+      ringOf(c, 5, 0.04, 1, 0.56, 0, 0.5);
+      light(c, function () { c.lineWidth = 0.05; for (var k = 0; k < 5; k++) { var a = (k + 0.5) / 5 * TAU + 0.5; c.beginPath(); c.moveTo(Math.cos(a) * 0.2, Math.sin(a) * 0.2); c.lineTo(Math.cos(a) * 1.1, Math.sin(a) * 1.1); c.stroke(); } c.lineWidth = 0.27; c.beginPath(); c.moveTo(0, 0); c.lineTo(0.8, -0.25); c.stroke(); });
+      c.strokeStyle = c.fillStyle; c.lineWidth = 0.08; c.beginPath(); c.moveTo(0, 0); c.lineTo(0.82, -0.26); c.stroke();
+      for (var i = 0; i < 6; i++) { c.beginPath(); c.arc(0.5 + (i >> 1) * 0.15, -0.16 - (i >> 1) * 0.047 + (i % 2 ? 0.07 : -0.07), 0.045, 0, TAU); c.fill(); }
+    },
+    /* Frangipani: five petals, each leaning over the next like a pinwheel. */
+    plumeria: function (c) {
+      for (var k = 0; k < 5; k++) { c.save(); c.rotate(k / 5 * TAU); c.beginPath(); c.moveTo(0.02, 0); c.bezierCurveTo(0.2, -0.5, 0.85, -0.62, 1, -0.12); c.bezierCurveTo(1.02, 0.22, 0.5, 0.26, 0.02, 0); c.fill(); c.restore(); }
+    },
+    peony: function (c) {
+      polar(c, 120, function (t) { var r = 0.86 + 0.14 * Math.abs(Math.sin(t * 4.5)) + 0.02 * Math.sin(t * 23); return [Math.cos(t) * r, Math.sin(t) * r]; });
+      light(c, function () { folds(c, 6, 0.7, 0.2); folds(c, 5, 0.46, 0.9); folds(c, 3, 0.23, 0.4); });
+    },
+    camellia: function (c) { ringOf(c, 7, 0.1, 1, 0.42, 0, 0.1); light(c, function () { folds(c, 5, 0.6, 0.3); }); heart(c, 0.22); },
+    mum: function (c) { ringOf(c, 19, 0.2, 1, 0.1, 0, 0); c.beginPath(); c.arc(0, 0, 0.5, 0, TAU); c.fill(); light(c, function () { folds(c, 9, 0.44, 0.1, 0.06); folds(c, 6, 0.23, 0.5, 0.06); }); },
+    jasmine: function (c) { ringOf(c, 6, 0.06, 1, 0.23, 1, 0.2); c.beginPath(); c.arc(0, 0, 0.16, 0, TAU); c.fill(); },
+    lily: function (c) {
+      ringOf(c, 3, 0, 1, 0.3, 1, 0.2); ringOf(c, 3, 0, 0.95, 0.22, 1, 0.2 + PI / 3);
+      c.strokeStyle = c.fillStyle; c.lineWidth = 0.035;
+      for (var k = 0; k < 6; k++) { var a = k / 6 * TAU + 0.2 + PI / 6, x = Math.cos(a) * 0.52, y = Math.sin(a) * 0.52; c.beginPath(); c.moveTo(0, 0); c.lineTo(x, y); c.stroke(); c.beginPath(); c.ellipse(x, y, 0.045, 0.1, a, 0, TAU); c.fill(); }
+    },
+    dogwood: function (c) { ringOf(c, 4, 0.05, 1, 0.52, -1, 0.4); heart(c, 0.13); },
+    rose: function (c) {
+      polar(c, 90, function (t) { var r = 0.88 + 0.12 * Math.abs(Math.cos(t * 2.5)); return [Math.cos(t) * r, Math.sin(t) * r]; });
+      light(c, function () { c.lineWidth = 0.08; c.beginPath(); for (var k = 0; k <= 60; k++) { var t = k / 60 * TAU * 2.1, r = 0.08 + k / 60 * 0.62; c.lineTo(Math.cos(t) * r, Math.sin(t) * r); } c.stroke(); folds(c, 5, 0.84, 0.3, 0.06); });
+    },
+    cosmos: function (c) { ringOf(c, 8, 0.16, 1, 0.3, -1, 0.1); heart(c, 0.16); },
+    /* Hydrangea: a round head of small four-petalled flowers. */
+    hydrangea: function (c) {
+      for (var k = 0; k < 19; k++) {
+        var ring = k ? k < 7 ? 1 : 2 : 0, a = ring === 1 ? k / 6 * TAU : k / 12 * TAU + 0.2;
+        c.save(); c.translate(Math.cos(a) * ring * 0.385, Math.sin(a) * ring * 0.385); c.rotate(k * 1.3); c.scale(0.225, 0.225); ringOf(c, 4, 0.05, 1, 0.5, 0, 0); c.restore();
+      }
+    },
     palmate: function (c) {
       var lobes = [[0, 1], [0.78, 0.9], [-0.78, 0.9], [1.55, 0.72], [-1.55, 0.72], [2.3, 0.42], [-2.3, 0.42]];
       polar(c, 64, function (t) {
@@ -832,6 +908,7 @@ sitemap: false
     stub(st, W, H); bucketLimbs(st);
 
     /* Leaves, on the fitted limbs. */
+    if (pl.bloom) poseLimbs(st, 0, 0, null);
     var lr = prng(seed * 40503 + 977), scale = spec.leafScale, leaves = [];
     function lb(lo, hi) { return lo + (hi - lo) * lr(); }
     var even = !!EVEN[pl.leaf];
@@ -878,6 +955,18 @@ sitemap: false
           }
           at += pl.hang.gap * scale / st.llen[i] * lb(0.8, 1.3);
         }
+      }
+    }
+    /* Flowers open near the ends of the twigs, each with room of its own. */
+    if (pl.bloom) {
+      var held = [];
+      for (i = st.n - 1; i >= 0; i--) {
+        if (st.ld[i] < maxDepth - 1 || lr() > pl.bloom.chance) continue;
+        var fl = lb(pl.bloom.size[0], pl.bloom.size[1]) * scale, ft = lb(0.75, 1), fu = 1 - ft, fq = i * 6;
+        var fx = fu * fu * C[fq] + 2 * fu * ft * C[fq + 2] + ft * ft * C[fq + 4], fy = fu * fu * C[fq + 1] + 2 * fu * ft * C[fq + 3] + ft * ft * C[fq + 5];
+        if (held.some(function (h) { var dx = h[0] - fx, dy = h[1] - fy, far = (h[2] + fl) * 1.02; return dx * dx + dy * dy < far * far; })) continue;
+        held.push([fx, fy, fl]);
+        leaves.push({ limb: i, along: ft, angle: lr() * TAU, droop: 0, len: fl, sy: fl * lb(0.74, 1), phase: lr() * TAU, keep: lr() * 0.5, kind: 2 });
       }
     }
     /* Thinning is nested: each leaf carries one fixed draw, and a sparser
@@ -940,15 +1029,10 @@ sitemap: false
   }
 
   /* ======================= the scene ======================= */
-  /* Everything a scene can be made of. Numbers are steps in the tables below. */
-  var PARTS = {
-    leaves: [1, 2, 3, 4], shade: [1, 2, 2, 3], soft: [1, 2, 2, 3, 4], wind: [1, 2, 2, 3], spots: [0, 1, 2, 3, 4],
-    hour: [0, 1, 2, 3, 3, 4, 4, 5, 6, 6],             /* 6 is moonlight: one scene in five */
-    tint: ["ink", "ink", "spring", "summer", "autumn", "winter", "rose", "sea", "plum"],
-    surface: ["paper", "washi", "linen", "plaster"],
-    window: ["open", "open", "open", "open", "window", "round"],
-    wall: ["plain", "springwash", "autumnwash", "winterwash", "termwash", "rosewash", "seawash", "plumwash"]
-  };
+  /* Only the plants change from word to word. The rest is the original design as
+     it opens: cream paper, ink shadows, an open sky. Numbers are steps in the
+     tables below; hour 2 is plain white light, so the paper keeps its own colour. */
+  var PARTS = { leaves: [2], shade: [2], soft: [2], wind: [2], spots: [2], hour: [2], tint: ["ink"], surface: ["paper"], window: ["open"], wall: ["plain"] };
   function anyOf(a) { return a[Math.floor(Math.random() * a.length)]; }
   /* The near tree is dealt like a card from a shuffled pack, so every plant
      has its turn before one comes back. The rest is left to chance. */
@@ -1134,7 +1218,8 @@ sitemap: false
     } else {
       var su = stemOf(pl), ps = pl.size[1] * ls * S * 1.08;
       add(pl.leaf + "|" + su.toFixed(3), leafDrawer(pl.leaf, su), ps, ps);
-      if (pl.hang) { var hp = pl.hang.size[1] * ls * S * 1.08; add("raceme", SHAPES.raceme, hp, hp); } else add("dot", SHAPES.dot, 4, 4);
+      if (pl.hang) { var hp = pl.hang.size[1] * ls * S * 1.08; add("raceme", SHAPES.raceme, hp, hp); }
+      else if (pl.bloom) { var fp = pl.bloom.size[1] * ls * S * 1.08; add(pl.bloom.kind, SHAPES[pl.bloom.kind], fp, fp); } else add("dot", SHAPES.dot, 4, 4);
     }
     add("spot", SHAPES.spot, 16 * S, 16 * S);
     var x = 2, h = 0, i, d;
@@ -1347,7 +1432,7 @@ sitemap: false
     if (st.crown) shown = drawCrown(L, ctx, st, time, amp, ox, oy);
     else {
       var fLimb = st.fLimb, fAlong = st.fAlong, fAngle = st.fAngle, fDroop = st.fDroop, fLen = st.fLen, fSy = st.fSy, fPhase = st.fPhase, fKeep = st.fKeep, fKind = st.fKind, ld = st.ld;
-      var m = st.m, pl = st.plant, off = BASE[pl.leaf] + stemOf(pl), cand = L.cand, fwa, fwv;
+      var open = null, m = st.m, pl = st.plant, off = BASE[pl.leaf] + stemOf(pl), cand = L.cand, fwa, fwv;
       if (windNow) { fwa = st.fwa || (st.fwa = new Float32Array(m)); fwv = st.fwv || (st.fwv = new Float32Array(m)); }
       cell = cells[0]; c2 = cells[1];
       for (j = 0; j < m; j++) {
@@ -1356,6 +1441,13 @@ sitemap: false
         q = fLimb[j] * 6; t = fAlong[j]; u = 1 - t;
         px = u * u * C[q] + 2 * u * t * C[q + 2] + t * t * C[q + 4];
         py = u * u * C[q + 1] + 2 * u * t * C[q + 3] + t * t * C[q + 5];
+        if (fKind[j] === 2) {
+          a = fAngle[j] + amp * 0.05 * Math.sin(time * 1.4 + fPhase[j]);
+          if (windNow) a += spring(fwa, fwv, j, across(px, py, a) * 0.12, 50, 4.5);
+          (open || (open = [])).push(a, px, py, fLen[j] * (0.35 + 0.65 * grow), fSy[j] * (0.35 + 0.65 * grow), grow);
+          cen[j * 2] = px; cen[j * 2 + 1] = py; if (j === cand) L.cand = -1;
+          continue;
+        }
         if (fKind[j] === 1) {
           a = PI / 2 + amp * 0.07 * Math.sin(time * 1.25 + fPhase[j]) + amp * 0.03 * Math.sin(time * 2.9 + fPhase[j] * 1.7);
           if (windNow) a += spring(fwa, fwv, j, across(px, py, a) * 0.16, 36, 3.6) + airSpeed() * 0.08 * Math.sin(clockT * 6.1 + fPhase[j] * 3);
@@ -1380,6 +1472,18 @@ sitemap: false
         if (grow < 1) ctx.globalAlpha = 1;
       }
       shown = j;
+      /* Flowers lie over the leaves. A petal is thin, so its shadow is paler,
+         with a rim of light that keeps it apart from the leaves behind. */
+      if (open) for (var pass = 0; pass < 2; pass++) {
+        ctx.globalCompositeOperation = pass ? "source-over" : "destination-out";
+        for (i = 0; i < open.length; i += 6) {
+          var wide = pass ? 1 : 1.16; co = Math.cos(open[i]) * wide * S; si = Math.sin(open[i]) * wide * S;
+          ctx.globalAlpha = open[i + 5] * (pass ? 0.86 : 1);
+          ctx.setTransform(co * open[i + 3], si * open[i + 3], -si * open[i + 4], co * open[i + 4], open[i + 1] * S + ox, open[i + 2] * S + oy);
+          ctx.drawImage(atlas, c2.sx, c2.sy, c2.sw, c2.sh, c2.ux, c2.uy, c2.uw, c2.uh);
+        }
+        ctx.globalAlpha = 1;
+      }
     }
     L.shown = shown;
 
