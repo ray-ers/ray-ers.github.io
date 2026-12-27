@@ -84,8 +84,3 @@ sass:
   sass_dir: _sass
   style: compressed
 
-#-------------------------------
-# Collections Settings
-collections:
-  atelier_items:
-    output: false
