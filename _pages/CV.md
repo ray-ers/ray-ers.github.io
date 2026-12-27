@@ -154,28 +154,28 @@ permalink: /cv/
     <div class="cv-item">
         <h3 class="cv-item__title">2025</h3>
         <ul class="cv-item__list">
-            <li>Master in Architecture | Admissions: Lund University, Royal Danish Academy | Scholarship: Not applied for</li> <!--ankhhuynh@gmail.com-->
+            <li>Master in Architecture | Admissions: Lund University, Royal Danish Academy | Scholarship: Not applied for</li> <!--Anh Khoa-->
         </ul>
     </div>
     <div class="cv-item">
         <h3 class="cv-item__title">2024</h3>
         <ul class="cv-item__list">
-            <li> Master in Information Management | Scholarship: Taiwan ICDF | Admission: National Taiwan University</li> <!--tranlyanh1507@gmail.com-->
-            <li> PhD in Tourism Management | Admission & Scholarship: National Kaohsiung University of Hospitality and Tourism</li><!--chittv@ntu.edu.vn-->
+            <li> Master in Information Management | Scholarship: Taiwan ICDF | Admission: National Taiwan University</li> <!--Tran Ly-->
+            <li> PhD in Tourism Management | Admission & Scholarship: National Kaohsiung University of Hospitality and Tourism</li><!--Van Chi-->
         </ul>
     </div>
     <div class="cv-item">
         <h3 class="cv-item__title">2022</h3>
          <ul class="cv-item__list">
-            <li> Bachelor in Business Administration | Scholarship: Taiwan MOE | Admission: YZU, ISU, CYCU, NSYSU, NTHU</li> <!--trankhoalinh@gmail.com-->
-            <li> Master in Business Administration | Admission & Scholarship: Chang Gung University</li> <!--phuongngt3006@gmail.com-->
-            <li> Master in Civil Engineering Management | Admission & Scholarship: National Cheng Kung University</li><!--thuydung15397@gmail.com-->
+            <li> Bachelor in Business Administration | Scholarship: Taiwan MOE | Admission: YZU, ISU, CYCU, NSYSU, NTHU</li> <!--Tran Khoa Linh-->
+            <li> Master in Business Administration | Admission & Scholarship: Chang Gung University</li> <!--Phuong-->
+            <li> Master in Civil Engineering Management | Admission & Scholarship: National Cheng Kung University</li><!--Thuy Dung-->
         </ul>
     </div>
     <div class="cv-item">
         <h3 class="cv-item__title">2021</h3>
         <ul class="cv-item__list">
-            <li> International Master of Arts Program in Cultural and Creative Industries | Scholarship: Taiwan ICDF  | Admission: Taipei National University of the Arts </li> <!--quyenutpham@gmail.com-->
+            <li> International Master of Arts Program in Cultural and Creative Industries | Scholarship: Taiwan ICDF  | Admission: Taipei National University of the Arts </li> <!--Quyen Pham-->
         </ul>
     </div>
         <div class="cv-item">
