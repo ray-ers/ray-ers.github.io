@@ -2,53 +2,44 @@
 layout: page
 title: About
 permalink: /about/
-description: Kien Pham (Ray) — environmental researcher, educator, and writer interested in cities, resilience, learning, and the ways people relate to places.
+description: Pham Trung Kien (Kien Pham). PhD in environmental research, working on international cooperation at Nha Trang University.
 ---
 
 <section class="cv-section">
-  <h2>Background</h2>
   <p>
-    I am Kien Pham (Ray), an environmental researcher with a PhD in Earth and Environmental Sciences from Gustave Eiffel University. My work examines urban ecosystems, ecosystem services, and the contribution of nature-based solutions to resilient cities.
+    Hello, I’m Kien. My full name is Pham Trung Kien, and some friends know me as Ray.
+  </p>
+  <p>
+    I now work at the Office of External Cooperation of Nha Trang University, the place where I once
+    studied environmental technology. In between came a master’s in Taiwan, then a PhD with Gustave
+    Eiffel University in France.
   </p>
 </section>
 
 <hr class="paragraph-divider">
 
 <section class="cv-section">
-  <h2>Research interests</h2>
+  <h2>What I study</h2>
   <p>
-    My research focuses on urban resilience and sustainability, including the systematic assessment of
-    urban nature-based solutions and the ecosystem services they provide. I enjoy turning research methods and
-    findings into accessible writing and interactive visualizations — you can find examples in the
-    <a href="/research/">Research</a> section.
+    I am interested in what urban nature support for our well-being, and what it asks of us in return. My work has
+    looked at how urbanisation changed the value of ecosystem services in Nha Trang, and at how urban
+    food gardens can be assessed through the links between food, water and soil, including the harms
+    alongside the benefits. See <a href="/research/">Research</a>.
   </p>
+  <p>The views here are my own and do not represent my employer.</p>
 </section>
 
 <hr class="paragraph-divider">
 
-<section class="cv-section">
-  <h2>Teaching and project work</h2>
+<section class="cv-section" lang="vi">
+  <h2>Tiếng Việt</h2>
   <p>
-    Alongside research, I take part in teaching, workshops, and academic service. A summary of these
-    engagements, together with professional development activities and the results of my mentees,
-    is available in my <a href="/cv/">CV</a>.
-  </p>
-</section>
-
-<hr class="paragraph-divider">
-
-<section class="cv-section">
-  <h2>Collaboration and services</h2>
-  <p>
-    Since 2016 I have written about preparing study-abroad applications, and over the years I have
-    supported mentees in winning full government scholarships, with many others receiving admission
-    offers with funding for master's and PhD programs. I offer one-on-one coaching for motivation
-    letters, study plans, and scholarship essays.
+    Xin chào, mình là Kiên (Phạm Trung Kiên). Hiện mình làm việc tại Phòng Hợp tác Đối ngoại, Trường
+    Đại học Nha Trang, cũng là nơi mình từng học ngành công nghệ môi trường. Sau đó mình học thạc sĩ
+    tại Đài Loan và làm tiến sĩ tại Đại học Gustave Eiffel (Pháp).
   </p>
   <p>
-    If you would like to work with me, please reach out through the <a href="/contact/">contact form</a>
-    or by email at contact@kien-pham.com. The original description of this service is also available
-    in Vietnamese on the <a href="/service/">Service</a> page. If you find my writing useful, you can
-    support me on <a href="https://ko-fi.com/kienphamtrung"><b>Ko-fi</b></a>.
+    Mình quan tâm đến những gì thiên nhiên trong đô thị mang lại cho con người, và cả những gì nó đòi
+    hỏi ở chúng ta. Các quan điểm ở đây là của cá nhân mình, không đại diện cho nơi mình công tác.
   </p>
 </section>
