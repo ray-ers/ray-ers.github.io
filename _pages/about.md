@@ -21,7 +21,7 @@ description: Pham Trung Kien (Kien Pham). PhD in environmental research, working
 <section class="cv-section">
   <h2>What I study</h2>
   <p>
-    I am interested in what urban nature support for our well-being, and what it asks of us in return. My work has
+    I am interested in how urban nature supports our well-being, and what it asks of us in return. My work has
     looked at how urbanisation changed the value of ecosystem services in Nha Trang, and at how urban
     food gardens can be assessed through the links between food, water and soil, including the harms
     alongside the benefits. See <a href="/research/">Research</a>.
