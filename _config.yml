@@ -34,7 +34,7 @@ hero:
 
 #-------------------------------
 # Newsletter (_includes/footer-widgets/widget-subscribe.html)
-mailchimp: true # To enable the mailchimp form, use the value 'true'.
+mailchimp: false # To enable the mailchimp form, use the value 'true'.
 mailchimp__title: New writing and projects
 mailchimp__text: Receive occasional updates when I publish new research notes, essays, resources, or visual projects.
 mailchimp__identifier: kien-pham.us9.list-manage.com/subscribe/post?u=448369886e33234793205a1e9&amp;id=9ac65d85d2 # Add your MailChimp form identifier.
@@ -75,6 +75,9 @@ defaults:
 
 include:
   - _pages
+
+exclude:
+  - README.md
 
 # Tags
 tag_page_dir: tag
