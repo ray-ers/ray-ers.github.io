@@ -81,8 +81,8 @@ layout: null
   button { font: inherit; color: inherit; }
   .quiet-btn {
     background: none; border: 0; padding: 0.35rem 0; margin: 0; cursor: pointer;
-    font-size: 0.84rem; letter-spacing: 0.02em; color: var(--ink-soft);
-    text-decoration: underline 1px var(--hairline); text-underline-offset: 0.42em;
+    font-size: 0.88rem; font-weight: 600; letter-spacing: 0.02em; color: var(--ink-soft);
+    text-decoration: underline 1px var(--edge); text-underline-offset: 0.42em;
     transition: color 0.3s ease, text-decoration-color 0.3s ease;
   }
   .quiet-btn:hover { color: var(--vermilion); text-decoration-color: var(--vermilion); }
@@ -147,7 +147,7 @@ layout: null
   @keyframes write-stroke { to { stroke-dashoffset: 0; } }
   .pick { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; align-items: center; margin: 0 0 0.5rem; }
   .pick .quiet-btn { min-height: 44px; min-width: 44px; text-decoration-color: transparent; }
-  .pick [lang] { font-size: 1.4rem; line-height: 1.2; }
+  .pick [lang] { font-weight: 400; font-size: 1.4rem; line-height: 1.2; }
   .pick [aria-pressed="true"] { color: var(--vermilion-text); text-decoration-color: var(--vermilion-text); }
 
   /* The letters carry a faint glow of plain wall, so a deep shadow never hides them. */
@@ -158,7 +158,7 @@ layout: null
   /* ---------- about this page ---------- */
   .name { display: flex; align-items: baseline; gap: 0.8rem; }
   .name .quiet-btn { min-height: 44px; min-width: 44px; }
-  .pair { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.1rem 1.6rem; }
+  .langs { gap: 0.2rem; }
   .about {
     box-sizing: border-box; width: min(35rem, calc(100vw - 32px)); max-height: min(44rem, calc(100vh - 48px)); overflow: auto; overscroll-behavior: contain;
     padding: 1.3rem 1.5rem 1.5rem; border: 1px solid var(--edge); border-radius: 14px; background: var(--raised); background-color: var(--paper); color: var(--ink);
@@ -211,12 +211,13 @@ layout: null
   /* On a phone the three buttons share one row. */
   @media (max-width: 599px) {
     .top { flex-wrap: wrap; gap: 0.1rem 1rem; }
-    .top-acts, .pair { display: contents; }
-    .langs { order: 1; } .hans { order: 2; flex: 0 0 100%; } .levels { order: 3; }
+    .top-acts { display: contents; }
+    .name { flex: 0 0 100%; } .langs { margin-left: auto; } .hans { flex: 0 0 100%; }
     .levels .quiet-btn { flex: 1 1 0; min-width: 34px; }
     .levels { flex: 0 0 100%; gap: 0; }
     .levels > span { white-space: nowrap; }
     .word-acts { flex-wrap: nowrap; gap: 0.45rem; }
+    .tabs { column-gap: 0.8rem; } .tabs .quiet-btn { font-size: 0.88rem; }
     .pill { flex: 1 1 auto; padding: 0.4rem 0.3rem; font-size: 0.9rem; white-space: nowrap; }
     .poem { grid-template-columns: 1fr; gap: 0; }
     .poem .en { margin-bottom: 0.45rem; }
@@ -234,17 +235,16 @@ layout: null
 <div class="page" id="page">
   <div class="first">
     <header class="top" id="topBar">
-      <div class="name"><p class="plate">Leaflight</p><button type="button" class="quiet-btn" id="aboutBtn" aria-haspopup="dialog" data-t="about">About</button></div>
-      <div class="top-acts">
-        <div class="pair">
+      <div class="name"><p class="plate">Leaflight</p><button type="button" class="quiet-btn" id="aboutBtn" aria-haspopup="dialog" data-t="about">About</button>
         <div class="scripts langs" role="group" aria-label="Language / Ngôn ngữ">
-          <button type="button" class="quiet-btn" id="lang-en" lang="en" aria-pressed="true">English</button>
-          <button type="button" class="quiet-btn" id="lang-vi" lang="vi" aria-pressed="false">Tiếng Việt</button>
+          <button type="button" class="quiet-btn" id="lang-en" lang="en" aria-label="EN, English" aria-pressed="true">EN</button>
+          <button type="button" class="quiet-btn" id="lang-vi" lang="vi" aria-label="VN, Tiếng Việt" aria-pressed="false">VN</button>
         </div>
+      </div>
+      <div class="top-acts">
         <div class="scripts hans" role="group" aria-label="Characters" data-l="chars">
           <button type="button" class="quiet-btn" id="script-t" aria-pressed="true" data-t="trad">Traditional</button>
           <button type="button" class="quiet-btn" id="script-s" aria-pressed="false" data-t="simp">Simplified</button>
-        </div>
         </div>
         <div class="scripts levels" role="group" aria-label="HSK level" data-l="level">
           <span aria-hidden="true" data-t="level">HSK level</span>
@@ -354,6 +354,6 @@ layout: null
 </dialog>
 
 <!-- The typefaces come last, so the light never waits for them. -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
 
 </body></html>
